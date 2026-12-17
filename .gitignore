@@ -1,0 +1,10 @@
+.env
+venv/
+.venv/
+agent_config.yaml
+node_modules/
+dist/
+backend/database/*.db
+backend/database/*.db-shm
+backend/database/*.db-wal
+__pycache__/
